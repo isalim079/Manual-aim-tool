@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aim Assist Overlay</string>
+    <string name="overlay_permission_required">"Draw over other apps" permission is required</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="start_overlay">Start Overlay</string>
+    <string name="stop_overlay">Stop Overlay</string>
+    <string name="overlay_running">Overlay is active</string>
+    <string name="overlay_stopped">Overlay is stopped</string>
+    <string name="notification_channel_name">Aim Assist Service</string>
+    <string name="notification_title">Aim Assist Running</string>
+    <string name="notification_text">Overlay is active. Tap to open controls.</string>
+    <string name="notification_title_locked">Aim Assist Locked</string>
+    <string name="notification_text_locked">Overlay is locked — touches pass through to the game. Tap notification to unlock.</string>
+</resources>
